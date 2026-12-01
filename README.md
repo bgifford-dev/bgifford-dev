@@ -15,12 +15,20 @@ Currently working toward an Associate in Applied Science in Computer Technology 
 - **[Microplastics Analysis](https://github.com/bgifford-dev/microplastics)** — Particle concentrations across common sources and regions
 - **[Processed Foods Nutrition](https://github.com/bgifford-dev/processed-foods)** — Comparative analysis of sugar, sodium, and calories in ultra-processed categories
 
+### Systems & Security Concepts
+- **[Systems Programming & Firmware](https://github.com/bgifford-dev/systems-firmware-overview)** — Hardware communication patterns, ring buffers, and optimization thinking
+- **[DMA & Low-Level Hardware](https://github.com/bgifford-dev/dma-overview)** — Direct Memory Access, IOMMU, and memory models
+- **[PCIe & DMA Defensive Security](https://github.com/bgifford-dev/pcie-dma-defense-overview)** — IOMMU isolation, kernel DMA protection, and detection concepts
+- **[UEFI, TPM & Secure Boot](https://github.com/bgifford-dev/uefi-tpm-overview)** — Secure boot chains, measured boot, and TPM attestation
+- **[Reverse Engineering (Defensive)](https://github.com/bgifford-dev/reverse-engineering-overview)** — Methodology and tooling for malware and security research
+- **[GPC Accessibility Remapping](https://github.com/bgifford-dev/gpc-accessibility)** — Controller remapping for players with limited mobility
+
 ## Skills
 **Languages & Tools**  
 Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Jupyter · Git
 
 **Focus Areas**  
-Data cleaning · Exploratory analysis · Visualization · Basic predictive modeling · Clear documentation
+Data cleaning · Exploratory analysis · Visualization · Basic predictive modeling · Systems & hardware security concepts · Accessibility scripting · Clear documentation
 
 ## Currently Learning
 - Stronger statistical foundations
